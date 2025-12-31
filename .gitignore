@@ -1,0 +1,10 @@
+# Java / Spring
+target/
+*.log
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
